@@ -3,7 +3,7 @@
 hylla new [OPTIONS] NAME [TAGS] ...
 ```
 
-**Options:**
+**Options**
 
 ```--commands```
 
