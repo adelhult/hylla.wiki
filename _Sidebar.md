@@ -8,7 +8,7 @@ Commands:
 
 **[list]()**
 
-**[new]()**
+**[new](https://github.com/adelhult/hylla/wiki/Create-a-new-project)**
 
 **[open]()**
 
