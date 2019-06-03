@@ -1,17 +1,17 @@
 Commands:
 
-**[docs]()**
+**[docs](https://github.com/adelhult/hylla/wiki/Open-Github-page)**
 
-**[edit]()**
+**[edit](https://github.com/adelhult/hylla/wiki/Edit-a-project)**
 
-**[home]()**
+**[home](https://github.com/adelhult/hylla/wiki/Open-the-directory-where-all-the-projects-are-stored)**
 
-**[list]()**
+**[list](https://github.com/adelhult/hylla/wiki/List-all-projects)**
 
 **[new](https://github.com/adelhult/hylla/wiki/Create-a-new-project)**
 
-**[open]()**
+**[open](https://github.com/adelhult/hylla/wiki/Open-a-project)**
 
-**[remove]()**
+**[remove](https://github.com/adelhult/hylla/wiki/Remove-a-project)**
 
 
